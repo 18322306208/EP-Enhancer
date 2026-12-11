@@ -1,0 +1,8 @@
+/weights/
+/runs/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+__pycache__/

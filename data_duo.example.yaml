@@ -1,0 +1,14 @@
+# Place this YAML at the root of a prepared YOLO-format DUO dataset.
+# Match each images/<split> directory with labels/<split> and use the same
+# filename stems for images and labels. Each split may instead name a text
+# file listing images (e.g. train.txt with entries like ./images/1.jpg).
+train: images/train
+val: images/val
+test: images/test
+
+# DUO COCO categories in ascending category_id order, mapped to YOLO IDs 0-3.
+names:
+  0: holothurian
+  1: echinus
+  2: scallop
+  3: starfish
