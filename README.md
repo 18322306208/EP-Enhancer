@@ -4,7 +4,7 @@ This project trains EP-Enhancer jointly with a YOLOv8 detector for underwater ob
 
 ## Install
 
-Use a Python 3.12 virtual environment. Install the project dependencies in that environment.
+Use a Python 3.8.0 virtual environment. Install the project dependencies in that environment.
 
 ```sh
 python -m pip install -r requirements.txt
