@@ -1,4 +1,4 @@
-torch==1.9.0
+torch==2.5.1
 torchvision==0.20.1
 numpy>=1.26,<2
 opencv-python>=4.8,<4.12
